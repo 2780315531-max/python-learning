@@ -48,3 +48,11 @@ while index < len(str_data):
         k_count += 1
     index += 1
 print(f"a的数量：{a_count}，k的数量：{k_count}")
+
+#练习1.将1-1000之间（含1000）所有的五倍数累加
+sum_num = 0
+for i in range(1,1001):
+    if i % 5 == 0:
+        sum_num += i
+print(sum_num)
+
